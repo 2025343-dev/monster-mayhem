@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Monster Mayhem</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+    <header>
+      <h1>👾 Monster Mayhem</h1>
+      <p class="subtitle">Click a hex to place your monster — click again to deselect</p>
+    </header>
+
+    <div id="info-bar">
+      <span id="selected-info">No hex selected</span>
+      <span id="coord-info"></span>
+    </div>
+
+    <div id="board-wrapper">
+      <canvas id="board" width="660" height="620"></canvas>
+    </div>
+
+    <div id="legend">
+      <div class="legend-item">
+        <span class="swatch" id="swatch-normal"></span> Normal
+      </div>
+      <div class="legend-item">
+        <span class="swatch" id="swatch-hover"></span> Hover
+      </div>
+      <div class="legend-item">
+        <span class="swatch" id="swatch-selected"></span> Selected (Monster)
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

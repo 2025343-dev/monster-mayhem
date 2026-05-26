@@ -1,0 +1,121 @@
+/* =============================================
+   Monster Mayhem — style.css
+   All visual styling lives here.
+   ============================================= */
+
+/* ---------- Google Font ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Share+Tech+Mono&display=swap');
+
+/* ---------- CSS Variables (easy to change colours) ---------- */
+:root {
+  --bg:          #0d0d1a;
+  --panel:       #13132a;
+  --border:      #2a2a5a;
+  --accent:      #00ffcc;
+  --accent2:     #ff3d6e;
+  --text:        #e0e0ff;
+  --text-dim:    #7070aa;
+
+  /* Hex colours — used in JS too (canvas fillStyle) */
+  --hex-fill:     #1a1a3a;
+  --hex-stroke:   #3a3a7a;
+  --hex-hover:    #00ffcc44;
+  --hex-selected: #ff3d6e;
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* ---------- Body ---------- */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Share Tech Mono', monospace;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+/* ---------- App wrapper ---------- */
+#app {
+  width: 100%;
+  max-width: 720px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+/* ---------- Header ---------- */
+header {
+  text-align: center;
+}
+
+header h1 {
+  font-family: 'Press Start 2P', monospace;
+  font-size: clamp(14px, 3vw, 22px);
+  color: var(--accent);
+  text-shadow: 0 0 12px var(--accent);
+  letter-spacing: 2px;
+}
+
+header .subtitle {
+  margin-top: 8px;
+  color: var(--text-dim);
+  font-size: 11px;
+}
+
+/* ---------- Info bar ---------- */
+#info-bar {
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 16px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--accent);
+}
+
+#coord-info { color: var(--text-dim); }
+
+/* ---------- Board ---------- */
+#board-wrapper {
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 30px #00ffcc22;
+  background: var(--panel);
+}
+
+#board {
+  display: block;
+  cursor: pointer;
+}
+
+/* ---------- Legend ---------- */
+#legend {
+  display: flex;
+  gap: 24px;
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  display: inline-block;
+}
+
+#swatch-normal   { background: #1a1a3a; border: 1px solid #3a3a7a; }
+#swatch-hover    { background: #00ffcc44; border: 1px solid #00ffcc; }
+#swatch-selected { background: #ff3d6e; border: 1px solid #ff3d6e; }
